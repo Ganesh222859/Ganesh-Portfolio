@@ -1,25 +1,35 @@
-# Ganesh Singh — Portfolio
+# 📟 Ganesh Singh — [ GANESH_OS ]
 
-Modern portfolio built with **Next.js 14**, **Three.js**, and **Framer Motion**.  
-Apple-clean dark aesthetic · WebGL particles · 3D micro-interactions · Google Meet booking.
+A premium **Retro-Terminal / CRT-Themed** full-stack developer portfolio. Built for high-performance speed, immersive interactions, and showcasing autonomous agent capabilities.
 
 ---
 
-## ⚡ Quick Start
+## 🌟 Key Features
+
+*   **🖥️ Realistic Boot Sequence**: A high-tech system preloader with sequential logs and absolute full-screen fading reveal powered by `framer-motion`.
+*   **📟 Terminal Dashboard**: Module grids including `00_SYSTEM_PROFILE`, `01_SPECIFICATIONS`, and specialized `05_AI_AGENT_ARCH`.
+*   **🤖 AI Agent Architecture**: Dedicated showcase highlighting multi-agent pipelines, MCP tools, and autonomous node execution setup.
+*   **📅 Secure Meet Booking**: Integrated system layout that allows viewers to seamlessly setup technical sync nodes via Google Meet requests.
+
+---
+
+## 🚀 Setup & Execution
+
+### ⚡ Quick Start (Local)
+
+To run the operating shell locally:
 
 ```bash
 # 1. Install dependencies
 npm install
 
-# 2. Run dev server
+# 2. Trigger Dev Server
 npm run dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000)
+Open [http://localhost:3000](http://localhost:3000) inside your standard view uplink.
 
----
-
-## 🏗 Build for Production
+### 🏗️ Production Build
 
 ```bash
 npm run build
@@ -28,64 +38,44 @@ npm start
 
 ---
 
-## 🚀 Deploy (Recommended: Vercel)
+## 📁 Environment Tree
 
-1. Push this folder to a GitHub repo
-2. Go to [vercel.com](https://vercel.com) → New Project → Import your repo
-3. Click **Deploy** — zero config needed
-
----
-
-## 📁 Project Structure
-
-```
+```text
 src/
 ├── app/
-│   ├── layout.js       # Root layout + metadata
-│   └── page.js         # Main page assembly
+│   ├── layout.js       # Root wrapper + document CRT filter setup
+│   └── page.js         # GaneshOS Control Panel & Dashboard logics
 ├── components/
-│   ├── Cursor.js        # Custom cursor with ring
-│   ├── Preloader.js     # Animated name reveal preloader
-│   ├── ThreeScene.js    # WebGL particles + floating spheres
-│   ├── Nav.js           # Fixed nav + scroll progress bar
-│   ├── Hero.js          # Full-viewport hero with Three.js BG
-│   ├── About.js         # Bio, skills, marquee strip
-│   ├── Work.js          # Experience with 3D tilt cards
-│   ├── Projects.js      # Project cards with spotlight effect
-│   ├── Education.js     # Education + certifications
-│   ├── Contact.js       # Contact section
-│   ├── Footer.js        # Footer
-│   ├── FloatButton.js   # Floating Google Meet CTA
-│   └── BookingModal.js  # Full booking modal → mailto
-├── lib/
-│   └── data.js          # All content in one place
-└── styles/
-    └── globals.css      # Design system + animations
+│   ├── Preloader.js     # [NEW] Fullscreen typewriter boot overlay
+│   ├── cursor.js        # Terminal dot tracking Cursor trigger
+...
+└── lib/
+    └── data.js          # Unified Source of Truth (Bio, Skills, Projects)
 ```
 
 ---
 
-## ✏️ Updating Content
+## 🎨 Tech Specifications
 
-All content lives in **`src/lib/data.js`** — just edit that file.
-
----
-
-## 🎨 Tech Stack
-
-| Layer | Tech |
-|---|---|
-| Framework | Next.js 14 (App Router) |
-| 3D / WebGL | Three.js + @react-three/fiber |
-| Animation | Framer Motion + CSS |
-| Styling | Tailwind CSS + CSS Variables |
-| Fonts | Bebas Neue · DM Mono · Instrument Sans |
-| Deploy | Vercel (recommended) |
+| Tier | Tech Spec |
+| :--- | :--- |
+| **Framework** | Next.js 14 (App Router) |
+| **Animation Core** | Framer Motion + CSS Glitch Keyframes |
+| **Theming & Color** | Static Custom CRT Overlay (`--term-green`) |
+| **Typography** | `VT323` Courier Monospace Layouts |
+| **Continuous Sync** | Vercel Serverless Pipelines |
 
 ---
 
-## 📅 Google Meet Booking
+## ✏️ Content Management
 
-The booking modal pre-fills a `mailto:` with all form data.  
-To upgrade to a real calendar system, replace the `mailto` in `BookingModal.js`  
-with a **Cal.com** embed or **Google Calendar API** integration.
+To update your profile stats, certificates, or AI agents toolkit:
+Modify **`src/lib/data.js`** directly. The dashboard dynamic-loads files reactively.
+
+---
+
+## 📅 Contact / Booking
+
+Setup utilizing static requests targeting `BookingModal.js` pre-filled structures.  
+Upgrade pipelines utilizing node integrations supported via Google API connections.
+

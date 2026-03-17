@@ -1,0 +1,204 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=VT323&display=swap');
+
+:root {
+  --term-bg: #0a0a0c;
+  --term-green: #00ff41;
+  --term-dim: #008f11;
+  --term-glow: rgba(0, 255, 65, 0.35);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body {
+  background-color: var(--term-bg);
+  color: var(--term-green);
+  font-family: 'VT323', 'Courier New', monospace;
+  font-size: 18px;
+  line-height: 1.4;
+  overflow-x: hidden;
+  height: 100%;
+}
+
+/* ── CRT EFFECT ── */
+body::before {
+  content: " ";
+  display: block;
+  position: fixed;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  right: 0;
+  background: linear-gradient(rgba(18, 16, 16, 0) 50%, rgba(0, 0, 0, 0.25) 50%),
+    linear-gradient(90deg, rgba(255, 0, 0, 0.06), rgba(0, 255, 0, 0.02), rgba(0, 0, 255, 0.06));
+  z-index: 9999;
+  background-size: 100% 2px, 3px 100%;
+  pointer-events: none;
+}
+
+body::after {
+  content: " ";
+  display: block;
+  position: fixed;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  right: 0;
+  background: radial-gradient(circle, transparent 60%, rgba(0, 0, 0, 0.4) 100%);
+  z-index: 9998;
+  pointer-events: none;
+}
+
+/* ── TEXT GLOW ── */
+.glow {
+  text-shadow: 0 0 4px var(--term-green);
+}
+
+/* ── LAYOUT ── */
+.terminal-window {
+  max-width: 100%;
+  min-height: 100vh;
+  margin: 0;
+  border: 1px solid var(--term-green);
+  background: rgba(10, 10, 12, 0.85);
+  box-shadow: 0 0 15px var(--term-glow);
+  padding: 1.5rem;
+  position: relative;
+}
+
+@media (max-width: 768px) {
+  .terminal-window {
+    margin: 1rem;
+    padding: 1rem;
+  }
+}
+
+.term-header {
+  border-bottom: 1px dashed var(--term-green);
+  padding-bottom: 0.5rem;
+  margin-bottom: 1.5rem;
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.9rem;
+  color: var(--term-dim);
+}
+
+/* ── BUTTONS ── */
+.term-btn {
+  background: transparent;
+  border: 1px solid var(--term-green);
+  color: var(--term-green);
+  padding: 0.3rem 0.8rem;
+  font-family: inherit;
+  font-size: 1rem;
+  cursor: pointer;
+  margin-top: 1rem;
+  transition: all 0.2s;
+}
+
+.term-btn:hover {
+  background: var(--term-green);
+  color: var(--term-bg);
+  box-shadow: 0 0 8px var(--term-green);
+}
+
+/* ── RESPONSIVE ── */
+.dashboard-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  /* Default mobile 1 column */
+  gap: 1.5rem;
+  margin-top: 1.5rem;
+  align-items: start;
+  /* Prevents boxes stretching to max row height */
+}
+
+@media (min-width: 768px) {
+  .dashboard-grid {
+    grid-template-columns: repeat(2, 1fr);
+    /* Tablet/Small Desktop 2 columns */
+  }
+}
+
+@media (min-width: 1200px) {
+  .dashboard-grid {
+    grid-template-columns: repeat(3, 1fr);
+    /* Large Desktop 3 columns */
+  }
+
+  /* Bento Grid Placements */
+  .p-profile {
+    grid-column: 1;
+    grid-row: 1;
+  }
+
+  .p-specs {
+    grid-column: 2;
+    grid-row: 1;
+  }
+
+  .p-history {
+    grid-column: 3;
+    grid-row: 1;
+  }
+
+  .p-projects {
+    grid-column: 1;
+    grid-row: 2;
+  }
+
+  .p-ai-agent {
+    grid-column: 2 / span 2;
+    grid-row: 2 / span 2;
+  }
+
+  .p-awards {
+    grid-column: 1;
+    grid-row: 3;
+  }
+
+  .p-comms {
+    grid-column: 1;
+    grid-row: 4;
+  }
+}
+
+.grid-span-2 {
+  grid-column: span 1;
+  /* Default mobile 1 column */
+}
+
+@media (min-width: 768px) {
+  .grid-span-2 {
+    grid-column: span 2;
+    /* Tablet/Desktop 2 columns */
+  }
+}
+
+.ascii-art {
+  white-space: pre;
+  font-family: inherit;
+  color: var(--term-dim);
+  line-height: 1;
+  font-size: 11px;
+}
+
+.blink {
+  animation: blinker 1s step-start infinite;
+}
+
+@keyframes blinker {
+  50% {
+    opacity: 0;
+  }
+}

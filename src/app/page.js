@@ -401,7 +401,7 @@ export default function Home() {
                   </div>
                   <div style={{ display: 'flex', alignItems: 'center', gap: '0.6rem', marginBottom: '0.4rem' }}>
                     <span style={{ fontSize: '1.1rem', fontWeight: 'bold', color: '#00ff99', letterSpacing: '0.05em' }}>
-                      ◈ <Typewriter words={['AI AGENT ARCHITECT', 'FULL STACK DEVELOPER ENTHUSIAST']} />
+                      ◈ <Typewriter words={['AI AGENT ARCHITECT', 'FULL STACK DEVELOPER']} />
                     </span>
                     <span className="blink" style={{ color: '#00ff99' }}>█</span>
                   </div>

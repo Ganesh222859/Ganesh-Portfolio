@@ -92,7 +92,7 @@ export const data = {
       title: 'IBM Full Stack Software Developer Professional Certificate',
       issuer: 'Coursera × IBM',
       date: 'December 2025',
-      url: 'https://www.coursera.org/account/accomplishments/professional-cert/certificate/M2RA2ZV7ISD6',
+      url: 'https://www.coursera.org/account/accomplishments/professional-cert/certificate/M2BA2ZV7ISD6',
     },
     {
       title: 'Programming with Python',

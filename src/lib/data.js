@@ -1,6 +1,6 @@
 export const data = {
   name: 'Ganesh Singh',
-  role: 'Full Stack Developer',
+  role: 'SHOPIFY_DEVELOPER ',
   email: 'mst.ganesh.singh@gmail.com',
   phone: '+91-7506529999',
   linkedin: 'https://www.linkedin.com/in/ganeshsingh95/',
@@ -122,6 +122,7 @@ export const data = {
     'Shopify / E-commerce Consultation',
     'Technical Discussion',
     'General Introduction',
+    'Other',
   ],
   agentArchitect: {
     headline: 'AI AGENT ARCHITECT',

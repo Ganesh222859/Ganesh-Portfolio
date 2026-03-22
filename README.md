@@ -76,6 +76,6 @@ Modify **`src/lib/data.js`** directly. The dashboard dynamic-loads files reactiv
 
 ## 📅 Contact / Booking
 
-Setup utilizing static requests targeting `BookingModal.js` pre-filled structures.  
+Setup utilizing static requests targeting `BookingModal.js` pre-filled structures
 Upgrade pipelines utilizing node integrations supported via Google API connections.
 
